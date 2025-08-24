@@ -1,0 +1,16 @@
+# Python files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments and their variables
+.venv/
+.env.*
+env/
+Include/
+Lib/
+Scripts/
+share/
+pyvenv.cfg
+venv/
